@@ -2,6 +2,7 @@ Welcome to the Crush-And-Jump wiki!
 
 
 כותרת ראשית: Crash And Jump
+
 !קפוץ ממטרה למטרה ותחזיק את המוחץ בגבורה
 
 מהות המשחק
