@@ -103,7 +103,8 @@
 
 3. Angry Birds
 
-![Game-Mechanic-in-Angry-Birds-requires-fine-motor-skills-and-physics-knowledge-to-solve](https://github.com/MHA-FinalProject/Crush-And-Jump/assets/118722490/18084ed8-3ff0-45ab-a98b-daeaca47b0b7)
+![maxresdefault (1)](https://github.com/MHA-FinalProject/Crush-And-Jump/assets/118722490/a7c70b47-c660-4143-9ba1-a04e2b46b6c1)
+
 
 שלושת המשחקים נמצאים ב-appstore
 
