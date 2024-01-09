@@ -105,6 +105,8 @@
 
 ![Game-Mechanic-in-Angry-Birds-requires-fine-motor-skills-and-physics-knowledge-to-solve](https://github.com/MHA-FinalProject/Crush-And-Jump/assets/118722490/18084ed8-3ff0-45ab-a98b-daeaca47b0b7)
 
+שלושת המשחקים נמצאים ב-appstore
+
 
 * שימו קישור וצילום-מסך להמחשה.
 
