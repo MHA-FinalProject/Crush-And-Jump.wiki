@@ -96,7 +96,7 @@
 
 זהו את שלושת המשחקים הדומים ביותר. לגבי כל אחד מהם:
 
-המשחק subway surfer:
+1. המשחק subway surfer:
 ![subwaysurfers-1677630205274](https://github.com/MHA-FinalProject/Crush-And-Jump/assets/118722490/bbc9e7d4-13f3-44a0-bf13-8d11883e2bd8)
 
 
