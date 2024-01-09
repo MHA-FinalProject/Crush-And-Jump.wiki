@@ -89,6 +89,8 @@
 
 במשחק ישנו שחקן אחד בלבד ולכן המשחק משרת את מטרותיו של השחקן בלבד.
 
+השחקן נפסל ונופל לתהום באופן הבא:
+
 ![maxresdefault](https://github.com/MHA-FinalProject/Crush-And-Jump/assets/118722490/bc1dfab6-6ccd-464b-af99-01870b55ddef)
 
 ---
