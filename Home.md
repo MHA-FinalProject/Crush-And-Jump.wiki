@@ -1,3 +1,4 @@
+<div dir='rtl' lang='he'>
 
 # כותרת ראשית: Crash And Jump
 
