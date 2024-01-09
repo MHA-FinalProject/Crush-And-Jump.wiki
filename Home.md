@@ -96,8 +96,11 @@
 
 זהו את שלושת המשחקים הדומים ביותר. לגבי כל אחד מהם:
 
-1. המשחק subway surfer:
+1. Subway Surfer:
 ![subwaysurfers-1677630205274](https://github.com/MHA-FinalProject/Crush-And-Jump/assets/118722490/bbc9e7d4-13f3-44a0-bf13-8d11883e2bd8)
+
+2. Super Mario:
+![super-mario-bros-2026fec1a6fc4e1fbbe6f0bbb3adedab](https://github.com/MHA-FinalProject/Crush-And-Jump/assets/118722490/d07c6a22-ae9e-4a6c-90f3-8d08d2b9eba6)
 
 
 * שימו קישור וצילום-מסך להמחשה.
